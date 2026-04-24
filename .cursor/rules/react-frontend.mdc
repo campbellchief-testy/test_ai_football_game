@@ -1,0 +1,34 @@
+---
+description: React best practices for this project's frontend
+globs: client/**/*
+alwaysApply: false
+---
+
+# React frontend
+
+## Components
+- Functional components; small, focused components
+- Custom hooks for reusable logic; composition over inheritance
+- TypeScript for props; split large components
+
+## Hooks
+- Rules of Hooks; sensible useEffect deps and cleanup; avoid nested hooks
+
+## State
+- useState locally; useReducer for complex flows (e.g. match feed)
+- Context for shared game/session state; avoid unnecessary prop drilling
+
+## Performance
+- useMemo, useCallback, React.memo where justified; stable list keys
+
+## Forms
+- Controlled inputs, validation, loading/error states, accessibility
+
+## Error handling
+- Error boundaries where helpful; user-friendly async errors
+
+## Accessibility
+- Semantic HTML, ARIA where needed, keyboard navigation (core to this UI), focus management
+
+## Organization
+- Group related code under `features/` or similar; colocate styles with components when practical

@@ -1,0 +1,38 @@
+---
+description: Node.js and Express best practices for this project's backend
+globs: server/**/*
+alwaysApply: false
+---
+
+# Express / Node.js backend
+
+## Project structure
+- Use proper directory structure and module organization
+- Organize routes by domain; organize middleware clearly
+- Implement proper error handling and configuration management
+
+## Express setup
+- Proper middleware setup, routing, error handling
+- Security middleware, validation, static file serving where needed
+
+## API design
+- REST principles, versioning under `/api/v1`
+- Request validation (e.g. Zod), consistent error and response formats
+
+## Database integration
+- Prefer an ORM and migrations when persisting beyond seed JSON; pool connections; handle DB errors
+
+## Authentication
+- When added: JWT, password hashing, sessions, RBAC as appropriate
+
+## Security
+- CORS for the dev client origin, rate limiting and security headers in production, input validation
+
+## Performance
+- Caching where appropriate, async/await, logging
+
+## Testing
+- Unit and integration tests for routes and services where valuable
+
+## General
+- Node best practices, async/await, signal handling, document non-obvious APIs

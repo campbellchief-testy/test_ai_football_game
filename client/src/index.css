@@ -1,0 +1,76 @@
+:root {
+  --bg: #000000;
+  --title-blue: #0000aa;
+  --white: #ffffff;
+  --yellow: #ffff00;
+  --cyan: #00ffff;
+  --green: #00ff00;
+  --red: #ff0000;
+  --magenta: #ff00ff;
+  --grey-bar: #555555;
+  --dim: #888888;
+  --home-blue: #3366ff;
+  --away-green: #88ff88;
+  --pitch-line: #cccccc;
+  --grass: #0d280d;
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
+  line-height: 1.35;
+  color: var(--white);
+  background: var(--bg);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+a {
+  color: var(--cyan);
+}
+
+.retro-focus:focus-visible {
+  outline: 2px solid var(--magenta);
+  outline-offset: 2px;
+}
+
+.fx-comp-league {
+  color: #888888;
+}
+
+.fx-comp-cup {
+  color: #ff00ff;
+}
+
+.fx-opp-home-friendly,
+.fx-opp-home-league,
+.fx-opp-home-cup,
+.fx-opp-home-euro {
+  color: #ffff00;
+}
+
+.fx-opp-away-friendly,
+.fx-opp-away-cup,
+.fx-opp-away-euro {
+  color: #ff4444;
+}
+
+.fx-opp-away-league {
+  color: #ffffff;
+}
+
+.fx-opp-neutral {
+  color: #666666;
+}
